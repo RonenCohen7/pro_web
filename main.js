@@ -1,72 +1,72 @@
 const projects = [
     {
-        image: "/assets/images/meMotor.jpeg",
+        image: "./assets/images/meMotor.jpeg",
         link: "https://ronencohen7.github.io/motorbikelife/"
     },
     {
-        image: "/assets/images/chefCock1.jpg",
+        image: "./assets/images/chefCock1.jpg",
         link: "https://ronencohen7.github.io/chefAi/"
     },
     {
-        image: "/assets/images/chefCock3.png",
+        image: "./assets/images/chefCock3.png",
         link: "https://ronencohen7.github.io/chefAi/"
     },
     {
-        image: "/assets/images/crypto1.png",
+        image: "./assets/images/crypto1.png",
         link: "https://ronencohen7.github.io/Creypto-Currency-Project/"
     },
 
     {
-        image: "/assets/images/submarinePython1.png",
+        image: "./assets/images/submarinePython1.png",
         link: "https://your-project3-link.com"
     },
      {
-        image: "/assets/images/vacation1.png",
+        image: "./assets/images/vacation1.png",
         link: "https://your-project3-link.com"
     },
      {
-        image: "/assets/images/vacation2.png",
+        image: "./assets/images/vacation2.png",
         link: "https://your-project3-link.com"
     },
      {
-        image: "/assets/images/vacation3.png",
+        image: "./assets/images/vacation3.png",
         link: "https://your-project3-link.com"
     },
      {
-        image: "/assets/images/freeCashFlow1.png",
+        image: "./assets/images/freeCashFlow1.png",
         link: "https://your-project3-link.com"
     },
       {
-        image: "/assets/images/freeCashFlow2.png",
+        image: "./assets/images/freeCashFlow2.png",
         link: "https://your-project3-link.com"
     },
       {
-        image: "/assets/images/freeCashFlow3.png",
+        image: "./assets/images/freeCashFlow3.png",
         link: "https://your-project3-link.com"
     },
       {
-        image: "/assets/images/mackAlink1.png",
+        image: "./assets/images/mackAlink1.png",
         link: "https://your-project3-link.com"
     },
       {
-        image: "/assets/images/mackAlink2.png",
+        image: "./assets/images/mackAlink2.png",
         link: "https://your-project3-link.com"
     },
        {
-        image: "/assets/images/conesInfo1.png",
+        image: "./assets/images/conesInfo1.png",
         link: "https://your-project3-link.com"
     },
          {
-        image: "/assets/images/conesInfo2.png",
+        image: "./assets/images/conesInfo2.png",
         link: "https://your-project3-link.com"
     },
          {
-        image: "/assets/images/conesInfo3.png",
+        image: "./assets/images/conesInfo3.png",
         link: "https://your-project3-link.com"
     },
     {
-        image: "/assets/images/recipe.png",
-        link: "https://ronencohen7.github.io/.recipes-project/"
+        image: "./assets/images/recipe.png",
+        link: "https://ronencohen7.github.io/recipes-project/"
     }
 ];
 
